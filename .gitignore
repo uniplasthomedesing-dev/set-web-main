@@ -13,3 +13,4 @@ out/
 server/generated/
 dist-netlify/
 .netlify/
+.agents/
