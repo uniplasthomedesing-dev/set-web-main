@@ -15,7 +15,7 @@
     "format": "prettier --write src tests supabase/tests vite.config.mjs",
     "build:web": "node scripts/prepare-server.cjs && tsc -b && vite build --configLoader native --mode web --outDir out",
     "test:local": "node scripts/prepare-server.cjs && node --test server/tests/*.test.cjs",
-    "build:netlify": "node scripts/prepare-server.cjs && tsc -b && vite build --configLoader native --mode netlify --outDir dist-netlify",
+    "build:netlify": "node scripts/prepare-server.cjs && tsc -b && vite build --configLoader native --mode netlify --outDir dist-netlify && node scripts/finalize-netlify.cjs",
     "test:netlify": "node scripts/prepare-server.cjs && node --test server/tests/*.test.mjs"
   },
   "dependencies": {
