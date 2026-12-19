@@ -100,21 +100,6 @@ export function SeasonalNavigation({
       </div>
     );
   }
-  return (
-    <div className="seasonal-nav-banner container" aria-hidden="true">
-      <FestivalArtwork ramadan={ramadan} />
-      <div>
-        <small>
-          UNIPLAST · {ramadan ? "COLLECTION RAMADAN" : "ESPRIT DE FÊTE"}
-        </small>
-        <strong>{ramadan ? "Ramadan Moubarak" : "Meilleurs vœux"}</strong>
-        <p>
-          {ramadan
-            ? "Des moments de partage, une maison qui vous ressemble."
-            : "Une nouvelle année, de belles idées pour votre maison."}
-        </p>
-      </div>
-      <span className="seasonal-banner-sparkle">{ramadan ? "✦" : "❄"}</span>
-    </div>
-  );
+  /* Le menu reste identique au thème classique : aucun bloc saisonnier dans la navigation. */
+  return null;
 }
